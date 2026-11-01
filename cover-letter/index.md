@@ -31,6 +31,17 @@ I am also a Reformed Christian. My faith shapes how I understand work: as stewar
 
 If you would like to understand what I believe, here's a great summary of the Christian Gospel: <a href="https://blog.truthforlife.org/what-is-the-gospel" target="_blank">What Is the Gospel? →</a>  
 
+Mission:  
+To make a difference, to grow in character, and to seize the day!  
+
+Vision:  
+Be Thou my Vision, O Lord of my heart;  
+Naught be all else to me, save that Thou art.  
+Thou my best Thought, by day or by night,  
+Waking or sleeping, Thy presence my light.  
+[Be Thou My Vision - 
+Christian hymn - Wikipedia](https://en.wikipedia.org/wiki/Be_Thou_My_Vision?wprov=sfti1#Lyrics)  
+
 Sincerely,  
 Denis V. Aleksandrov  
 +389-77-975812  
