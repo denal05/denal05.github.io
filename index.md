@@ -4,7 +4,7 @@
 
 I help teams build, upgrade and troubleshoot Magento 2 stores.
 
-**6 years Magento/e-commerce · 7 years project management · 25+ year IT career**
+**8 years Magento/e-commerce · 7 years project management · 25+ year IT career**
 
 Magento upgrades · Custom modules · Checkout · APIs & integrations · Docker · Production troubleshooting
 
